@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "double乘积", "double乘积\double乘积.vcxproj", "{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Debug|x64.ActiveCfg = Debug|x64
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Debug|x64.Build.0 = Debug|x64
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Debug|x86.ActiveCfg = Debug|Win32
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Debug|x86.Build.0 = Debug|Win32
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Release|x64.ActiveCfg = Release|x64
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Release|x64.Build.0 = Release|x64
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Release|x86.ActiveCfg = Release|Win32
+		{7EFE0B52-0832-4A8B-B00B-AD6A0A7130D5}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6A1D8225-F590-48D8-AC54-E69344947C74}
+	EndGlobalSection
+EndGlobal

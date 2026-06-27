@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "反转链表", "反转链表\反转链表.vcxproj", "{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Debug|x64.ActiveCfg = Debug|x64
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Debug|x64.Build.0 = Debug|x64
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Debug|x86.ActiveCfg = Debug|Win32
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Debug|x86.Build.0 = Debug|Win32
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Release|x64.ActiveCfg = Release|x64
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Release|x64.Build.0 = Release|x64
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Release|x86.ActiveCfg = Release|Win32
+		{BFD89387-D5D2-45F5-9A7F-F1EE600B7F30}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {176E3606-54E6-412A-89FD-08E0CBEE3114}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,36 @@
+﻿# Visual Studio Code
+.vscode/
+
+# Build outputs
+build/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+*.ilk
+*.res
+*.aps
+*.ncb
+*.opt
+*.plg
+*.tmp
+
+# IDE
+.vs/
+*.vcxproj.user
+*.sln.docstates
